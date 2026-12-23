@@ -61,7 +61,7 @@ queuek<datatype>::queue(){
 
 template<class datatype>
 queue<datatype>::~queue(){
-    while(_top != nullptr){
+    while(_front != nullptr){
         node<datatype> *next = _front->_next;
         delete _front;
         _front = next;
